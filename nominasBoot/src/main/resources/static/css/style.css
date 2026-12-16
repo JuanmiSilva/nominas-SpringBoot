@@ -77,7 +77,8 @@ form {
 }
 
 input[type="text"],
-input[type="number"] {
+input[type="number"],
+input[type="password"] {
     padding: 10px;
     border: 1px solid #ccc;
     border-radius: 5px;
@@ -112,4 +113,49 @@ a > button {
 
 a {
     text-decoration: none;
+}
+
+/* ---------- Formulario de login ---------- */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 320px;
+    margin: 20px auto;
+}
+
+.login-form input[type="text"],
+.login-form input[type="password"] {
+    padding: 10px 12px;
+    font-size: 16px;
+    border: 1px solid #b0b0b0;
+    border-radius: 6px;
+    background-color: #fff;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.login-form input[type="text"]:focus,
+.login-form input[type="password"]:focus {
+    border-color: #2f6fed;
+    box-shadow: 0 0 0 3px rgba(47, 111, 237, 0.2);
+}
+
+.login-form input::placeholder {
+    color: #8a8a8a;
+}
+
+.login-form button[type="submit"] {
+    padding: 10px 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #2f6fed;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.login-form button[type="submit"]:hover {
+    background-color: #1f56c4;
 }
